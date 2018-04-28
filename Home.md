@@ -8,7 +8,10 @@ Amina ahmed mohammed
 Ziad abd Elrahman mohamed  the team leader
 
 The hardware system:
+
+
 Components used:
+
 An Arduino uno
 
 2 stepper motors
@@ -36,6 +39,8 @@ Angle brackets
 2 sliding gates for motors
 
 
+
+
 Hardware mechanism:
 In order to save time and finish the project before the deadline, the team got specialized where two were concerned with the hardware work and three for the software work.
 The team searched for the best structure that is both economical and efficient and came out the final body that we see in the figure below.
@@ -47,7 +52,13 @@ The schematic diagram of Arduino, driver and motor  connection:
 Then, the team searched for a way to connect the electromagnet as well. And a relay was used to link the electromagnet with the Arduino. We can control high voltage electronic devices using relays. A Relay is actually a switch which is electrically operated by an electromagnet. The electromagnet is activated with a low voltage, for example 5 volts from a microcontroller and it pulls a contact to make or break a high voltage circuit. 
 
 
+
+
+
+
+
 Software program development:
+
 Console program:
 In order to develop the game we had to search and fully understand the logic and the rules of the chess game. We wanted to create a user vs computer game. So, we started by creating a simple chess console board and starting adding and developing its function gradually. 
 The first program simply allowed the user to entre the moves, then it translates those moves to way to reach the correct piece position in the 2D array then swap the pieces . 
